@@ -1,0 +1,4 @@
+interface:
+  display_name: "金三 · 干货 Vlog 剪辑"
+  short_description: "从开箱、实测和生活记录中剪出有趣、连贯、观众用得上的故事"
+  default_prompt: "用 $jinjin-vlog-edit 剪这组实拍，让开箱有意思、方法看得懂，先给我一版完整预览。"
